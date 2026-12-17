@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.0.7 — preview
+
+Native SDKs updated: iOS 0.2.8 → 0.2.9, Android 0.0.13 → 0.0.14. No Dart API changes.
+
+- **Upload interval set by the console:** the native SDKs now send positions at the interval the console returns on
+  initialize (`upload_interval_sec`, 1–60 s). Without it they keep sending every 60 s. The console gives 2 s to demo keys only.
+
 ## 0.0.6 — preview
 
 Native SDKs updated: iOS 0.2.7 → 0.2.8, Android 0.0.12 → 0.0.13. No Dart API changes.

@@ -1,6 +1,6 @@
 {
   "platform": "flutter",
-  "currentVersion": "0.0.6",
+  "currentVersion": "0.0.7",
   "_readme": [
     "판올림마다 이 파일에 한 칸을 더한다. 비어 있으면 MCP 가 '변경 없음' 이라고 답할 근거가 없어",
     "에이전트가 추측으로 코드를 고치게 된다 — 그게 이 파일이 존재하는 이유다.",
@@ -63,6 +63,14 @@
       "breaking": false,
       "summary": "네이티브 SDK 를 iOS 0.2.8 · Android 0.0.13 으로 올렸다. 구역 체류를 서버로 보내 콘솔의 체류 이벤트가 트리거로 내려온다. Dart API 변경 없음.",
       "action": "pubspec 을 `^0.0.6` 으로 올린다. 코드는 고칠 것이 없다.",
+      "changes": []
+    },
+    {
+      "from": "0.0.6",
+      "to": "0.0.7",
+      "breaking": false,
+      "summary": "네이티브 SDK 를 iOS 0.2.9 · Android 0.0.14 로 올렸다. 좌표 전송 간격을 콘솔이 정한다(데모 키 2초, 그 밖은 지금처럼 60초). Dart API 변경 없음.",
+      "action": "pubspec 을 `^0.0.7` 로 올린다. 코드는 고칠 것이 없다.",
       "changes": []
     }
   ]
