@@ -1,6 +1,6 @@
 {
   "platform": "flutter",
-  "currentVersion": "0.0.7",
+  "currentVersion": "0.0.8",
   "_readme": [
     "판올림마다 이 파일에 한 칸을 더한다. 비어 있으면 MCP 가 '변경 없음' 이라고 답할 근거가 없어",
     "에이전트가 추측으로 코드를 고치게 된다 — 그게 이 파일이 존재하는 이유다.",
@@ -71,6 +71,14 @@
       "breaking": false,
       "summary": "네이티브 SDK 를 iOS 0.2.9 · Android 0.0.14 로 올렸다. 좌표 전송 간격을 콘솔이 정한다(데모 키 2초, 그 밖은 지금처럼 60초). Dart API 변경 없음.",
       "action": "pubspec 을 `^0.0.7` 로 올린다. 코드는 고칠 것이 없다.",
+      "changes": []
+    },
+    {
+      "from": "0.0.7",
+      "to": "0.0.8",
+      "breaking": false,
+      "summary": "네이티브 SDK 를 iOS 0.2.10 · Android 0.0.15 로 올렸다. UWB 를 쓸 수 없는 기기는 그 건물에 콘솔 BLE 기기가 등록돼 있으면 begin() 이 E2001·E2002 대신 BLE 로 측위한다(층·좌표, 구역 이벤트 없음). 오류 코드 E2005(Android)·E3010·E3011 추가. Dart API 변경 없음.",
+      "action": "① pubspec 을 `^0.0.8` 로 올린다. ② requestPermission() 의 unsupported 나 deviceAvailability() 로 측위 화면을 숨기던 앱은, BLE 기기가 등록된 건물에서는 측위가 시작된다는 점을 반영한다 — 화면을 막을지는 begin() 의 OneS1ghtException(E2001·E2002)으로만 정한다. BLE 측위에서는 구역 이벤트가 오지 않는다. ③ Android 에서 unsupported 인 기기는 앱이 BLE 권한(위치 · Android 12 이상 BLUETOOTH_SCAN)을 직접 요청한다(Snippets permission 단계).",
       "changes": []
     }
   ]

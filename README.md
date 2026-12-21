@@ -43,7 +43,7 @@ or in `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  ones1ght_sdk: ^0.0.7
+  ones1ght_sdk: ^0.0.8
 ```
 
 ```dart
