@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.0.8 — preview
+
+Native SDKs updated: iOS 0.2.9 → 0.2.10, Android 0.0.14 → 0.0.15. No Dart API changes.
+
+- **BLE positioning on devices without UWB:** on devices that cannot use UWB (iOS below 27 or no UWB chip, Android below 17
+  or no UWB chip), `begin()` now positions with the BLE devices registered in the console for that building, instead of
+  failing with `E2001`·`E2002`. Floor comes through `onFloorDetected` and coordinates through `onPosition`; zone events are
+  not emitted. Without usable registered BLE devices `begin()` still throws `E2001`·`E2002`.
+- `requestPermission()` (`unsupported`) and `deviceAvailability()` still answer for UWB — do not hide positioning UI on
+  them; decide from `begin()`. On Android the app requests the BLE permissions itself (location, and `BLUETOOTH_SCAN` on
+  Android 12+).
+- New error codes: `E2005` (Android, location services off) · `E3010` (no BLE radio map on the floor) · `E3011` (BLE device
+  could not be verified). All WARN.
+
 ## 0.0.7 — preview
 
 Native SDKs updated: iOS 0.2.8 → 0.2.9, Android 0.0.13 → 0.0.14. No Dart API changes.
